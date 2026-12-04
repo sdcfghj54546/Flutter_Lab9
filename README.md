@@ -1,17 +1,24 @@
-# slot_machine_konovalova
+# Лабораторная работа №9. Flutter: StatefulWidget и управление состоянием
 
-A new Flutter project.
+**ФИО:** Коновалова Ангелина
+**Группа:** ИСП242
+**Дата сдачи:** 04.12.2026
 
-## Getting Started
+## Что изучили
 
-This project is a starting point for a Flutter application.
+- Научились разделять логику и интерфейс с помощью `StatefulWidget` и класса `State`
+- Освоили обновление интерфейса через `setState()` при изменении данных (счетчик монет, смена картинок)
+- Изучили работу с асинхронностью (`async/await`) для создания плавной анимации вращения барабанов с эффектом замедления
+- Научились создавать отдельные переиспользуемые виджеты (вынесли `SlotRow` в отдельный файл)
+- Познакомились с виджетами анимации: `AnimatedOpacity` для приглушения картинок и `AnimatedSwitcher` для плавной смены текста
 
-A few resources to get you started if this is your first Flutter project:
+## Скриншот финального приложения
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+![Скриншот игры](img/step4_konovalova.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Инструкция по запуску
+
+1. Клонировать репозиторий: `git clone https://github.com/sdcfghj54546/Flutter_Lab9.git`
+2. Перейти в папку проекта: `cd slot_machine_konovalova`
+3. Установить зависимости: `flutter pub get`
+4. Запустить: `flutter run -d chrome`

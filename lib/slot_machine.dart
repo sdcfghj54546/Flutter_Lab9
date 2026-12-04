@@ -110,7 +110,7 @@ class _SlotMachineState
 
       if (isJackpot) {
         _coins += 10;
-        _message = 'ДЖЕКПОТ! 🤑 +10 монет';
+        _message = 'ДЖЕКПОТ! 🎰🎰🎰 +10 монет';
       } else if (isWin) {
         _coins += 3;
         _message = 'Победа! 🎉 +3 монеты';
